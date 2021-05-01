@@ -51,5 +51,5 @@ en el archivo invoice.py asegurarse de traer el QR con:
             image = base64.b64encode(output.getvalue())
         return image`
 
-# agregar version=4, box_size=3, border=1
+_### agregar version=4, box_size=3, border=1_
 
