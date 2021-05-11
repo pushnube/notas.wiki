@@ -4,7 +4,7 @@ Si se desea dar solo visibilidad a ciertos elementos como por ejemplo un campo, 
 
 ## Ejemplo:
 
-<field name="mi_campo" groups="sales_team.group_sale_manager" />
+`<field name="mi_campo" groups="sales_team.group_sale_manager" />`
 
 De esta manera solo tendrá visibilidad a este campo el Responsable de Ventas y quienes tengan permisos heredados.
 
